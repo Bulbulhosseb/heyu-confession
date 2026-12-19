@@ -1,26 +1,26 @@
 {
-  "id": "/",
-  "name": "HeyU — মনের কথা, নিজের মতো",
-  "short_name": "HeyU",
-  "description": "HeyU বাংলা Confession ও Social Community Platform। মনের কথা শেয়ার করো নিজের মতো।",
-  "start_url": "/",
-  "scope": "/",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#ffffff",
-  "theme_color": "#7650c8",
-  "icons": [
-    {
-      "src": "/icon-192-1.png",
-      "sizes": "192x192",
-      "type": "image/png",
-      "purpose": "any"
-    },
-    {
-      "src": "/icon-512.png",
-      "sizes": "512x512",
-      "type": "image/png",
-      "purpose": "any"
-    }
-  ]
+"id": "/",
+"name": "HeyU — মনের কথা, নিজের মতো",
+"short_name": "HeyU",
+"description": "HeyU বাংলা Confession ও Social Community Platform। মনের কথা শেয়ার করো নিজের মতো।",
+"start_url": "/",
+"scope": "/",
+"display": "standalone",
+"orientation": "portrait",
+"background_color": "#ffffff",
+"theme_color": "#7650c8",
+"icons": [
+{
+"src": "/icon-192-1.png",
+"sizes": "192x192",
+"type": "image/png",
+"purpose": "any"
+},
+{
+"src": "/icon-512.png",
+"sizes": "512x512",
+"type": "image/png",
+"purpose": "any"
+}
+]
 }

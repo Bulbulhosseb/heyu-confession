@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.heyu.community",
+      "sha256_cert_fingerprints": [
+        "05:CC:33:D7:E0:5E:39:D3:1F:97:BB:04:85:33:B2:DD:2E:2C:9A:76:52:5C:75:9C:BC:E8:07:DE:4A:4B:EA:A3"
+      ]
+    }
+  }
+]
